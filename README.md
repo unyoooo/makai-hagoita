@@ -2,6 +2,10 @@
 
 ![thumbnail](thumbnail.png)
 
+## ▶ ゲームで遊ぶ / Play the game
+
+**https://unyoooo.github.io/makai-hagoita/**
+
 
 真横から見た羽子板対戦ゲーム。魔王の娘マルが、弟子ソラ、執事セバス、魔王の3人と5点先取で羽根を打ち合います。
 
