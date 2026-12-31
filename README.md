@@ -7,6 +7,8 @@
 
 A side-view hagoita (Japanese battledore) versus game. Maru, daughter of the Demon King, rallies a feathered shuttlecock against her apprentice Sora, the butler Sebas, and the Demon King himself — first to 5 points.
 
+![gameplay](thumbnail2.png)
+
 ## 遊び方 / How to play
 - 左右ボタン（←→）で移動、跳ぶボタン（↑）でジャンプ
 - 打つボタンを長押しで溜めて、離して打つ。長く溜めるほど強いショット
