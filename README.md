@@ -13,6 +13,13 @@ A side-view hagoita (Japanese battledore) versus game. Maru, daughter of the Dem
 
 ![gameplay](thumbnail2.png)
 
+## プロローグ・ポッドキャスト / Prologue podcast
+
+なぜ魔界で羽子板対決をすることになったのか。マル・ソラ・セバス・魔王の四人が語る約2分のプロローグです。
+
+- 🎧 [prologue.mp3](prologue.mp3)
+- 📜 [台本 PROLOGUE.txt](PROLOGUE.txt)
+
 ## 遊び方 / How to play
 - 左右ボタン（←→）で移動、跳ぶボタン（↑）でジャンプ
 - 打つボタンを長押しで溜めて、離して打つ。長く溜めるほど強いショット
